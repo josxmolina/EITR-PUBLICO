@@ -1,5 +1,4 @@
-// Rutas relativas a este archivo, compartidas por la página y el visor.
+// PDF relativo a este archivo para conservar el prefijo de GitHub Pages.
 const catalogoB = {
-  visor: new URL('visor.html', document.currentScript.src).href,
-  pdf: new URL('folleto.pdf', document.currentScript.src).href
+  pdf: new URL('Catalogo_EITR_revisado_final_v3.pdf', document.currentScript.src).href
 }

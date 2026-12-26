@@ -59,6 +59,19 @@
 .fase.vista-catalogo .booklet .book{color:white}
 .fase .bookLinks{display:flex;align-items:center;flex-wrap:wrap;gap:16px 22px}
 .fase .bookLinks a:not(.btn){font-weight:600;text-decoration:underline;text-underline-offset:4px}
+.B .book>div{background-image:linear-gradient(transparent,#172f48f0),url(fotos/catalogo-portada.webp)}
+.B .drop{display:flex;align-items:center}
+.B #menu .programsLink{padding:0 4px 0 0;font:inherit;color:inherit;background:transparent}
+.B .drop>button{padding-inline:6px}
+.B footer .wrap{grid-template-columns:auto 1fr auto;gap:24px}
+.B footer nav{display:flex;flex-wrap:wrap;gap:12px 24px}
+.B .compactPartners{padding-block:18px;border-block:1px solid var(--line)}
+@media(max-width:860px){
+ .B .drop{display:grid;grid-template-columns:1fr auto}
+ .B #menu .programsLink,.B .drop>button{padding-block:14px}
+ .B #sub-programas{grid-column:1/-1}
+ .B footer .wrap{grid-template-columns:1fr}
+}
 .fase .choices a{border-radius:0;background:transparent;border-bottom:1px solid var(--line);padding:16px 0}
 .fase .choices a:hover svg{color:var(--hot)}
 .fase .steps b{font-size:26px;color:var(--blue)}
@@ -78,12 +91,9 @@
 .fase .seasons .lines b{font-size:clamp(18px,1.5vw,24px)}
 .fase.vista-adultos .lines+.text{margin-top:24px}
 .fase.vista-sobre .staff details{grid-column:1/-1;margin-top:12px}
-.fase.vista-malaga .groupPhoto{padding-top:var(--space);gap:24px}
-.fase .watercolor{display:grid;place-items:center;aspect-ratio:2;color:var(--navy);background:#eff6fa;border:1px dashed #85a6b8;border-radius:16px}
 .fase.vista-malaga .innerEnd .btn{max-width:100%;text-align:center;align-items:center}
 @media(max-width:760px){
  .fase .seasons{grid-template-columns:100%;gap:38px}
- .fase.vista-malaga .groupPhoto{grid-template-columns:1fr}
 }
 .fase.vista-jovenes .cinema .interior-block{display:flex;align-items:center;justify-content:space-between;gap:18px}
 .fase.vista-jovenes .cinema h2{margin:0}
@@ -102,6 +112,7 @@
 .fase.vista-contacto .insideHero{padding-bottom:32px}
 .fase.vista-contacto .contactPage form{padding:clamp(24px,3vw,48px)}
 .fase.vista-contacto .contactLinks{gap:8px}
+.fase.vista-contacto input[type=email]{font:inherit;width:100%;margin:8px 0 16px;padding:12px;border:1px solid var(--logo);border-radius:6px}
 .fase.vista-contacto .contactPage h2{margin:0 0 20px}
 .fase.vista-dublin .facts dt{font-weight:600}
 .fase.vista-dublin .cinema .watch{padding:18px;border-radius:12px;flex:1}

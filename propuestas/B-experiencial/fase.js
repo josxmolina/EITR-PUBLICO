@@ -1,4 +1,4 @@
-﻿// Capa visual exclusiva de B. Los enlaces comparten la misma entrada local.
+// Capa visual exclusiva de B. Los enlaces comparten la misma entrada local.
 ;(()=>{
 const places={
  dublin:['Dublín','Irlanda','Inglés','Dos campus conectados en el centro de Dublín. Combina las clases de inglés con las actividades de la tarde y conoce la ciudad con otros estudiantes.',[23,110,135]],
@@ -32,7 +32,7 @@ function rows(items){
 }
 const strip=(src,alt,title,desc,link,label)=>`<section class="editorial wrap interior-block">${cover(src,alt)}<div><small>${title}</small><h2>${desc}</h2>${ir(link,label+' '+arrow,'btn')}</div></section>`
 function programsPage(){
- const groups=[['jovenes','Jóvenes','Verano y curso académico',path+'de-excursion-campa.jpg'],['adultos','Adultos','Idiomas y prácticas', 'fotos/practicas-eeuu-1.jpg'],['formacion','Formación','Academia, universidad y empresas','fotos/academia-ingles-malaga-eitr.webp']]
+ const groups=[['jovenes','Jóvenes','Verano y curso académico',path+'de-excursion-campa.jpg'],['adultos','Adultos','Idiomas y prácticas', 'fotos/adultos-portada.webp'],['formacion','Formación','Academia, universidad y empresas','fotos/formacion-aula.webp']]
  return heading('Programas','Idiomas, estudios y prácticas','Elige tu <em>programa.</em>')+
  `<div class="routes wrap">${groups.map(([id,n,t,img])=>ir(id,cover(img,'')+`<span><b>${n}</b>${t}</span>`+up)).join('')}</div>`+
  section('En compañía','Viajar juntos',rows([['Familias','Aprender un idioma con tus hijos','familias'],['Colegios y academias','Estancias para grupos escolares','centros']]))+
@@ -46,7 +46,7 @@ function adultsPage(){
  ]
  const languages=[[65,'Inglés'],[66,'Francés'],[67,'Italiano'],[68,'Alemán'],[70,'Otros idiomas']]
  const description='Programas de inmersión lingüística en el extranjero para adultos que desean mejorar sus competencias en idiomas, descubrir nuevas culturas y vivir experiencias internacionales. Combinamos formación de calidad, práctica real del idioma y experiencias culturales adaptadas a diferentes edades, objetivos y necesidades profesionales o personales.'
- return `<div class="widePicture">${cover('fotos/practicas-eeuu-1.jpg','Junto al agua frente a la ciudad')}${heading('Adultos','Idiomas para adultos · 18+','Aprende a<br>tu <em>ritmo.</em>',description,'programas')}</div>`+
+ return `<div class="widePicture">${cover('fotos/adultos-portada.webp','Junto al agua frente a la ciudad')}${heading('Adultos','Idiomas para adultos · 18+','Aprende a<br>tu <em>ritmo.</em>',description,'programas')}</div>`+
  `<section class="wrap interior-block" id="cursos-adultos">
   <h2>Cursos en el extranjero para adultos</h2>
   <p>Cuéntanos qué idioma quieres, durante cuánto tiempo y te diseñaremos tu plan.</p>
@@ -58,7 +58,6 @@ function adultsPage(){
 }
 function malagaPage(){
  return heading('Estancias en Málaga, España','Grupos internacionales · Desde 10 participantes','Estancias en <em>Málaga, España</em>','Estancias dirigidas a grupos internacionales de estudiantes, profesorado e instituciones educativas, desde 10 participantes.')+
- `<div class="groupPhoto wrap" aria-hidden="true"><div class="watercolor">Acuarela 01</div><div class="watercolor">Acuarela 02</div></div>`+
  pasos('Qué incluye la estancia',[
   ['Viaje y alojamiento','Organizamos los traslados desde y hasta el aeropuerto y el alojamiento en familias anfitrionas o residencias, con pensión completa.'],
   ['Cultura y aprendizaje','El programa incluye actividades sociales, deportivas y culturales, además de excursiones y visitas profesionales. Las clases de español son opcionales.'],
@@ -134,7 +133,7 @@ function aboutTeam(){
 }
 function trainingPage(){
  return heading('Formación','De la academia a la empresa','Formación <em>continua.</em>','','programas')+
- `<section class="wrap training"><div>${cover('fotos/academia-ingles-malaga-eitr.webp','Estudiantes en el aula')}</div><div><small>Médicos y enfermeros</small><h2>Inglés, francés y alemán</h2><p>Cursos para médicos y enfermeros. Según el colectivo, hay cursos gratuitos o precios especiales.</p>${ir('cursos-sanitarios','Consultar cursos sanitarios '+arrow)}</div></section>`+
+ `<section class="wrap training"><div>${cover('fotos/formacion-aula.webp','Estudiantes en el aula')}</div><div><small>Médicos y enfermeros</small><h2>Inglés, francés y alemán</h2><p>Cursos para médicos y enfermeros. Según el colectivo, hay cursos gratuitos o precios especiales.</p>${ir('cursos-sanitarios','Consultar cursos sanitarios '+arrow)}</div></section>`+
  section('Idiomas para el trabajo','Inglés profesional y cursos para empresas',rows([
   ['Academia online','Clases de inglés y preparación de exámenes de Cambridge.',12],
   ['Formación bonificada','Consulta los requisitos para saber si tu empresa puede acceder a la bonificación.',15]
@@ -142,7 +141,7 @@ function trainingPage(){
 }
 function healthcareCoursesPage(){
  return heading('Cursos sanitarios','Médicos y enfermeros','Cursos <em>sanitarios</em>','Los médicos pueden acceder a cursos gratuitos o a precios especiales gracias al Colegio Andaluz de Colegios de Médicos. Los enfermeros disfrutan de precios especiales.','formacion')+
- `<div class="wrap innerEnd">${ir('contacto','Contacto '+arrow,'btn')}</div>`
+ `<div class="wrap innerEnd">${go('formacion','Volver a Formación')}${ir('contacto','Contacto '+arrow,'btn')}</div>`
 }
 function placesPage(){
  return heading('Destinos','Experiencias internacionales','¿Dónde quieres <em>aprender?</em>','Seis destinos destacados para empezar a explorar.')+
@@ -172,14 +171,25 @@ function galleryPage(){
 function bookPage(){
  const book=move('#catalogo')
  book.querySelector('h2').textContent='Programas internacionales'
- book.querySelector('small').textContent='EITR · Borrador'
- book.querySelector('p').textContent='Pasa las páginas en el visor o descarga el folleto para leerlo sin conexión.'
+ book.querySelector('small').textContent='EITR'
+ book.querySelector('p').textContent='Consulta el folleto o descárgalo para leerlo sin conexión.'
  book.querySelector('#readBook').outerHTML=`<div class="bookLinks">
-  <a class="btn" href="${catalogoB.visor}">Consultar catálogo ${arrow}</a>
-  <a href="${catalogoB.pdf}" download="Catalogo_EITR_Borrador.pdf">Descargar PDF</a>
+  <a class="btn" href="${catalogoB.pdf}">Consultar catálogo ${arrow}</a>
+  <a href="${catalogoB.pdf}" download>Descargar PDF</a>
   <a href="${catalogoB.pdf}" ${external}>Abrir PDF ↗</a>
  </div>`
- return [heading('Catálogo digital','European Institute for Teaching and Research','Catálogo <em>digital.</em>'),book]
+ return [heading('Catálogo','European Institute for Teaching and Research','Catálogo <em>digital.</em>'),book]
+}
+function demoContact(){
+ const page=$('.contactPage')
+ $('.contactLinks').insertAdjacentHTML('afterend',cover('fotos/contacto-londres.webp','Encuentro de EITR en Londres'))
+ page.querySelector('.storylinks').remove()
+ const form=page.querySelector('form')
+ form.innerHTML=`<small>Formulario de demostración</small><h2>Tu consulta</h2>
+  <p>Usa datos ficticios. El formulario no guarda ni envía información.</p>
+  <label>Correo electrónico<input type="email" maxlength="254" required></label>
+  <label>Consulta<textarea rows="5" minlength="10" maxlength="1000" required></textarea></label>
+  <button class="btn" type="submit">Probar formulario ${arrow}</button><div role="status"></div>`
 }
 const main=$('main')
 if(view){
@@ -193,7 +203,7 @@ if(view){
    renderPhotos(true)
    $('#place').onchange=()=>renderPhotos(true)
   }
-  if(!['malaga','cursos-sanitarios'].includes(view))main.insertAdjacentHTML('beforeend',`<section class="wrap innerEnd"><h3>¿Te ayudamos a elegir?</h3>${ir('contacto','Pedir información '+arrow,'btn')}</section>`)
+  if(!['adultos','malaga','cursos-sanitarios','catalogo','experiencias','galeria'].includes(view))main.insertAdjacentHTML('beforeend',`<section class="wrap innerEnd"><h3>¿Te ayudamos a elegir?</h3>${ir('contacto','Pedir información '+arrow,'btn')}</section>`)
   const title=$('.crumb span').textContent
   document.title=title+' · EITR'
   $('.wa').href='https://wa.me/'+empresa.telefono+'?text='+encodeURIComponent('Hola, me gustaría recibir más información sobre '+(view==='destino'?'los programas en '+title:title.toLowerCase())+'.')
@@ -214,7 +224,7 @@ if(view){
    ${rows([['Estancias en Málaga, España','Para grupos internacionales desde 10 participantes','malaga']])}
   </section>`)
  }
- if(view==='contacto')$('.contactLinks').insertAdjacentHTML('afterend',cover(path+'sobrenosotros-gallery5.jpg','Encuentro de EITR en Londres'))
+ if(view==='contacto')demoContact()
  if(view==='centros')$('.steps').parentElement.insertAdjacentHTML('afterend',`<div class="groupPhoto wrap">${cover(path+'5.jpeg','Actividad deportiva de un grupo de estudiantes')}${cover(path+'medios/sobrenosotros-gallery3.jpg','Clase de idiomas')}</div>`)
 }
 // Solo cambia el destino de los controles existentes de la portada.
@@ -227,7 +237,21 @@ for(const a of all('header a,footer a,.actions a')){
  const hash=a.hash.slice(1)
  if(['destinos','experiencias','catalogo','galeria','programas'].includes(hash))connect(a,hash)
 }
-for(const button of all('.audience button,#sub-programas button'))connect(button,button.dataset.group==='Adultos'?'adultos':button.dataset.group?'formacion':'programas')
+$('#menu a[href="index.html?pagina=sobre"]').textContent='Sobre EITR'
+const programsToggle=$('[aria-controls="sub-programas"]')
+programsToggle.insertAdjacentHTML('beforebegin',ir('programas','Programas','programsLink'))
+programsToggle.setAttribute('aria-label','Mostrar secciones de Programas')
+programsToggle.firstChild.remove()
+for(const button of all('.audience button,#sub-programas button[data-group]')){
+ const adult=button.dataset.group==='Adultos'
+ button.outerHTML=ir(adult?'adultos':'formacion',button.closest('.audience')?button.innerHTML:adult?'Adultos':'Formación')
+}
+$('#sub-programas .finder').remove()
+const footerLinks=[['','Inicio'],['adultos','Adultos'],['formacion','Formación'],['centros','Colegios y academias'],['experiencias','Experiencias'],['galeria','Galería'],['contacto','Contacto']]
+const footerWrap=$('footer .wrap')
+footerWrap.replaceChildren(footerWrap.firstElementChild)
+footerWrap.insertAdjacentHTML('beforeend',`<nav aria-label="Enlaces del pie">${footerLinks.map(([id,label])=>id?ir(id,label):'<a href="index.html">Inicio</a>').join('')}</nav>
+ <div><a href="mailto:${empresa.correo}">${empresa.correo}</a><a href="tel:+${empresa.telefono}">${telVisible}</a></div>`)
 if(view==='destino'&&city==='dublin')$('.cityStory button').setAttribute('aria-label','Reproducir el vídeo de Dublín')
 if(!view){
  $('.contactStrip').insertAdjacentHTML('beforebegin',`<section class="wrap storyInvite">
@@ -235,8 +259,9 @@ if(!view){
   <div><h2>Así vivieron su viaje.</h2>${go('experiencias','Ver experiencias')}</div>
  </section>`)
  all('.city').forEach((a,i)=>connect(a,placeURL(['dublin','brighton','vancouver'][i])))
- $('#catalogo p').textContent='Borrador del catálogo de programas internacionales de EITR.'
- connect($('#readBook'),'catalogo')
+ $('#catalogo p').textContent='Consulta el catálogo de programas internacionales de EITR.'
+ $('#readBook').outerHTML=ir('catalogo','Consultar catálogo '+up,'btn')
+ $('.compactPartners').innerHTML=go('sobre#convenios','Convenios y colaboradores')
 }
 if(view==='jovenes'){
  youthOffer()

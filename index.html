@@ -1,0 +1,18 @@
+﻿<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EITR · El mundo es tu aula</title>
+  <script>
+    const target = new URL('propuestas/B-experiencial/index.html', location.href)
+    target.search = location.search
+    if (!['#A', '#B', '#C'].includes(location.hash)) target.hash = location.hash
+    location.replace(target.href)
+  </script>
+  <noscript><meta http-equiv="refresh" content="0; url=propuestas/B-experiencial/index.html"></noscript>
+</head>
+<body>
+  <a href="propuestas/B-experiencial/index.html">Abrir «El mundo es tu aula»</a>
+</body>
+</html>

@@ -1,0 +1,185 @@
+/*
+Theme Name: EITR · El mundo es tu aula
+Version: 1.4.1
+Text Domain: eitr-b
+*/
+
+@font-face {
+    font-family: DM;
+    src: url(assets/dm-regular.ttf) format('truetype');
+    font-weight: 400;
+    font-display: swap;
+}
+@font-face {
+    font-family: DM;
+    src: url(assets/dm-semibold.ttf) format('truetype');
+    font-weight: 600;
+    font-display: swap;
+}
+@font-face {
+    font-family: DM;
+    src: url(assets/dm-extrabold.ttf) format('truetype');
+    font-weight: 800;
+    font-display: swap;
+}
+
+:root {
+    --eitr-navy: #172f48;
+    --eitr-blue: #466989;
+    --eitr-ink: #40566b;
+    --eitr-soft: #f0f5f9;
+    --eitr-line: #d5dfe7;
+    --eitr-orange: #ff8952;
+    --eitr-wrap: min(87%, 1344px);
+    --eitr-space: clamp(42px, 5vw, 82px);
+}
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; color: var(--eitr-navy); font: 16px/1.5 DM, Arial, sans-serif; }
+a { color: inherit; text-underline-offset: .22em; }
+a:hover { color: var(--eitr-blue); }
+:where(a, button):focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+.eitr-wrap { width: var(--eitr-wrap); margin-inline: auto; }
+.eitr-skip { position: absolute; z-index: 4; left: 1rem; top: 1rem; background: white; padding: .5rem; }
+.eitr-skip:not(:focus) { clip-path: inset(50%); }
+
+.eitr-header-inner, .eitr-footer-inner { display: flex; align-items: center; gap: 24px; }
+.eitr-header-inner { min-height: 84px; justify-content: space-between; }
+.eitr-logo { display: inline-flex; flex: none; }
+.eitr-logo img { display: block; width: 120px; height: auto; }
+.eitr-navigation ul, .eitr-footer ul { display: flex; flex-wrap: wrap; gap: 12px clamp(16px, 2.4vw, 36px); list-style: none; padding: 0; margin: 0; }
+.eitr-header a, .eitr-footer a { text-decoration: none; }
+.eitr-navigation a, .eitr-menu-toggle { font-size: .94rem; font-weight: 600; }
+.eitr-navigation .current-menu-item a { text-decoration: underline; text-decoration-color: var(--eitr-orange); }
+.eitr-menu-toggle { display: none; }
+.eitr-catalog-menu { list-style: none; padding: 0; margin: 0; }
+.eitr-catalog-menu a, .eitr-adult-content .wp-block-button__link, .eitr-home-content .wp-block-button__link, .eitr-program-page .wp-block-button__link {
+    display: inline-block;
+    border-radius: 100px;
+    background: var(--eitr-orange);
+    padding: .75rem 1.2rem;
+    color: var(--eitr-navy);
+    font-weight: 800;
+    line-height: 1.45;
+}
+.eitr-catalog-menu a:hover, .eitr-adult-content .wp-block-button__link:hover, .eitr-home-content .wp-block-button__link:hover, .eitr-program-page .wp-block-button__link:hover { background: var(--eitr-soft); color: var(--eitr-navy); }
+.eitr-navigation .menu-item-has-children { position: relative; }
+.eitr-navigation .sub-menu[hidden] { display: none; }
+.eitr-navigation .sub-menu {
+    position: absolute;
+    z-index: 4;
+    top: 100%;
+    left: 0;
+    display: grid;
+    gap: 0;
+    width: max-content;
+    min-width: 180px;
+    padding: 8px;
+    border-radius: 6px;
+    background: white;
+    color: var(--eitr-navy);
+    box-shadow: 0 5px 16px #172f4830;
+}
+.eitr-navigation .sub-menu a { display: block; padding: 8px 10px; }
+.eitr-submenu-toggle {
+    display: inline-grid;
+    place-items: center;
+    width: 30px;
+    height: 30px;
+    margin-left: 2px;
+    color: inherit;
+    background: transparent;
+    border: 0;
+    cursor: pointer;
+}
+.eitr-submenu-toggle::after { content: ''; width: 7px; height: 7px; border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(45deg); }
+.eitr-submenu-toggle[aria-expanded=true]::after { transform: rotate(225deg); }
+.eitr-footer { background: var(--eitr-navy); color: white; padding-block: 36px 68px; }
+.eitr-footer-inner { justify-content: space-between; align-items: start; }
+.eitr-footer a:hover { color: var(--eitr-orange); }
+.eitr-footer-contact { display: grid; gap: 8px; }
+.eitr-whatsapp {
+    position: fixed;
+    z-index: 5;
+    right: clamp(9px, 1.3vw, 26px);
+    bottom: max(18px, env(safe-area-inset-bottom));
+    display: grid;
+    place-items: center;
+    width: 52px;
+    height: 52px;
+    border: 2px solid white;
+    border-radius: 50%;
+    color: #0b3824;
+    background: #25d366;
+    box-shadow: 0 3px 14px #10283e26;
+}
+.eitr-whatsapp:hover { color: #0b3824; background: #51e18b; }
+
+.eitr-adult-content h1, .eitr-adult-content h2 { font-weight: 800; line-height: 1.07; letter-spacing: -.055em; }
+.eitr-adult-content h1 { font-size: clamp(52px, 6.5vw, 112px); margin: 16px 0; }
+.eitr-adult-content h2 { font-size: clamp(36px, 4vw, 66px); margin: 0 0 18px; }
+.eitr-adult-content p { margin: 0 0 16px; }
+.eitr-adult-content .eitr-kicker {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    font-size: .75rem;
+    font-weight: 800;
+    letter-spacing: .13em;
+    text-transform: uppercase;
+}
+.eitr-kicker::before { content: ''; background: var(--eitr-orange); width: 34px; height: 2px; flex: none; }
+.eitr-adult-content .eitr-adult-hero { padding: 0; color: white; background: var(--eitr-navy); }
+.eitr-adult-hero .wp-block-cover__background {
+    opacity: 1 !important;
+    background-image: linear-gradient(90deg, #112e49ed, #112e49bf 42%, #112e4910 90%);
+}
+.eitr-adult-content .eitr-adult-hero.wp-block-cover > .wp-block-cover__background.has-background-dim { background-color: transparent; }
+.eitr-adult-hero .wp-block-cover__image-background { object-position: center; }
+.eitr-adult-hero .eitr-hero-copy { width: var(--eitr-wrap); margin-inline: auto; padding-block: clamp(66px, 9vw, 132px); }
+.eitr-hero-copy h1 em { color: var(--eitr-orange); font-style: normal; }
+.eitr-hero-copy .eitr-intro-copy { max-width: 46ch; font-size: clamp(1rem, 1.35vw, 1.2rem); margin: 0; }
+
+.eitr-section { width: var(--eitr-wrap); margin-inline: auto; padding-block: var(--eitr-space); }
+.eitr-section > p, .eitr-practice-intro > p { color: var(--eitr-ink); }
+.eitr-language-list {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+.eitr-language-list p, .eitr-practice-list p { margin: 0; border-bottom: 1px solid var(--eitr-line); }
+.eitr-language-list a, .eitr-practice-list a { display: block; position: relative; padding: 16px 26px 16px 0; font-weight: 600; text-decoration: none; }
+.eitr-language-list a::after, .eitr-practice-list a::after { content: '↗' / ''; position: absolute; right: 0; top: 16px; }
+.eitr-practice-list a[href*="pagina=centros"]::after { content: '→' / ''; }
+.eitr-practice-section { display: grid; grid-template-columns: 2fr 3fr; align-items: start; gap: 5vw; padding-top: 0; }
+.eitr-practice-list { border-top: 1px solid var(--eitr-line); }
+.eitr-practice-list strong { font-size: clamp(20px, 1.8vw, 28px); letter-spacing: -.03em; }
+.eitr-practice-list a { color: var(--eitr-ink); font-weight: 400; }
+.eitr-practice-list a strong { color: var(--eitr-navy); }
+.eitr-language-list a:hover, .eitr-practice-list a:hover strong { color: var(--eitr-blue); }
+.eitr-training-link { background: var(--eitr-soft); padding-block: 30px; }
+.eitr-training-link p { width: var(--eitr-wrap); margin: 0 auto; font-weight: 800; }
+
+@media (max-width: 860px) {
+    .eitr-header-inner { min-height: 58px; flex-wrap: wrap; gap: 0 14px; }
+    .eitr-logo img { width: 94px; }
+    .eitr-menu-toggle:not([hidden]) { display: block; order: 2; padding: 8px 12px; color: inherit; background: white; border: 1px solid var(--eitr-line); border-radius: 5px; }
+    .eitr-navigation { order: 3; width: 100%; }
+    .eitr-navigation ul { display: grid; gap: 0; padding-block: 6px 12px; }
+    .eitr-navigation a { display: block; padding-block: 9px; }
+    .eitr-catalog-menu { margin-left: auto; }
+    .eitr-catalog-menu a { padding: 7px 10px; font-size: .78rem; }
+    .eitr-navigation .menu-item-has-children > a { display: inline-block; }
+    .eitr-navigation .sub-menu { position: static; width: auto; padding: 0 0 0 12px; box-shadow: none; }
+    .eitr-footer-inner { flex-wrap: wrap; }
+}
+@media (max-width: 600px) {
+    .eitr-adult-hero .wp-block-cover__background { background-image: linear-gradient(#142d488c, #112e49b8 24%, #112e49ed 76%); }
+    .eitr-adult-hero .wp-block-cover__image-background { object-position: 68% center; }
+    .eitr-adult-hero .eitr-hero-copy { padding-block: 90px 42px; }
+    .eitr-adult-content h1 { font-size: clamp(43px, 10.5vw, 61px); }
+    .eitr-language-list { grid-template-columns: 1fr 1fr; gap: 0 14px; }
+    .eitr-practice-section { grid-template-columns: 1fr; gap: 22px; }
+    .eitr-footer-inner { display: grid; }
+    .eitr-whatsapp { width: 45px; height: 45px; }
+}

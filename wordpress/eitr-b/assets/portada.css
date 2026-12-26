@@ -1,0 +1,103 @@
+.home .eitr-header {
+    position: absolute;
+    z-index: 3;
+    width: 100%;
+    color: white;
+    border-bottom: 1px solid #ffffff47;
+}
+.home .eitr-navigation > ul > li > a:hover { color: var(--eitr-orange); }
+.home .eitr-menu-toggle { color: white; background: transparent; border-color: #ffffff70; }
+.eitr-home-content h1, .eitr-home-content h2, .eitr-home-content h3 { margin: 0; font-weight: 800; line-height: 1.05; letter-spacing: -.045em; }
+.eitr-home-content h2 { font-size: clamp(32px, 4vw, 66px); }
+.eitr-home-content p { margin: 0; }
+.eitr-home-content .eitr-kicker {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    margin-bottom: 12px;
+    font-weight: 800;
+    font-size: .75rem;
+    letter-spacing: .13em;
+    text-transform: uppercase;
+}
+.eitr-home-content .wp-block-buttons { margin-top: 21px; }
+.eitr-home-slider { position: relative; background: var(--eitr-navy); }
+.eitr-home-slider > .eitr-home-slide[hidden], .eitr-home-slider > .eitr-home-slide:not(:first-child):not(.is-active) { display: none; }
+.eitr-home-content .eitr-home-slide { padding: 0; min-height: 0; color: white; }
+.eitr-home-content .wp-block-cover > .has-background-dim.wp-block-cover__background {
+    background-color: transparent;
+    opacity: 1;
+}
+.eitr-home-slide > .wp-block-cover__background {
+    background-image: linear-gradient(90deg, #0a1e32db, #0a1e3210 85%), linear-gradient(#10283ed9, transparent 38%, transparent 68%, #10283e70);
+}
+.eitr-home-hero-copy { width: var(--eitr-wrap); margin-inline: auto; padding-block: clamp(160px, 14vw, 238px) 118px; }
+.eitr-home-hero-copy :is(h1, h2) { font-size: clamp(58px, 8.5vw, 154px); line-height: .94; }
+.eitr-home-hero-copy em { color: var(--eitr-orange); font-style: normal; }
+.eitr-home-hero-copy > p:not(.eitr-kicker) { max-width: 29ch; margin-top: 22px; font-size: clamp(1.05rem, 1.45vw, 1.4rem); }
+.eitr-home-controls {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    z-index: 1;
+    right: 6.5%;
+    bottom: 34px;
+    color: white;
+    font-weight: 600;
+}
+.eitr-home-controls span::after { content: ''; display: inline-block; vertical-align: middle; width: clamp(16px, 4vw, 60px); height: 1px; margin: 0 0 0 12px; background: currentColor; }
+.eitr-home-controls button { border: 1px solid #ffffffab; color: white; background: transparent; font: inherit; width: 44px; height: 44px; border-radius: 50%; cursor: pointer; }
+.eitr-home-controls button:hover { color: var(--eitr-navy); background: white; }
+
+.eitr-home-programs, .eitr-home-catalog { background: var(--eitr-navy); color: white; }
+.eitr-home-three { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(16px, 3vw, 42px); }
+.eitr-home-programs .eitr-home-three { width: var(--eitr-wrap); margin-inline: auto; padding-block: 24px; }
+.eitr-home-program, .eitr-home-city { position: relative; border-block: 1px solid var(--eitr-line); }
+.eitr-home-program { padding: 14px 28px 14px 0; border-color: #ffffff40; }
+.eitr-home-program h3, .eitr-home-city h3 { font-size: clamp(22px, 2vw, 34px); }
+.eitr-home-program a, .eitr-home-city a { text-decoration: none; }
+.eitr-home-program a:hover { color: var(--eitr-orange); }
+.eitr-home-program a::after, .eitr-home-city a::after { content: '↗' / ''; position: absolute; inset: 0; display: flex; justify-content: flex-end; align-items: center; font-size: 19px; }
+.eitr-home-program p, .eitr-home-city p { margin-top: 4px; font-size: .92rem; }
+.eitr-home-section { width: var(--eitr-wrap); margin-inline: auto; padding-block: clamp(38px, 4vw, 70px); }
+.eitr-home-destinations .eitr-home-three { margin-top: 26px; }
+.eitr-home-city { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 14px; padding: 12px 26px 12px 0; }
+.eitr-home-city-photo { margin: 0; }
+.eitr-home-city-photo img { width: clamp(58px, 6vw, 85px); aspect-ratio: 1; border-radius: 50%; object-fit: cover; }
+
+.eitr-home-catalog-inner, .eitr-home-brief, .eitr-home-story, .eitr-home-contact-inner { display: flex; align-items: center; gap: clamp(18px, 5vw, 80px); }
+.eitr-home-catalog-inner { justify-content: center; }
+.eitr-home-content .eitr-home-book { flex: 0 0 clamp(110px, 16vw, 220px); min-height: 0; aspect-ratio: .77; padding: 14px; transform: rotate(-7deg); border-left: 5px solid var(--eitr-orange); border-radius: 3px 12px 12px 3px; box-shadow: 8px 7px var(--eitr-blue), 14px 11px var(--eitr-soft); }
+.eitr-home-book > .wp-block-cover__background { background-image: linear-gradient(transparent, #172f48f0); }
+.eitr-home-book .wp-block-cover__inner-container { align-self: flex-end; }
+.eitr-home-book p { font-size: clamp(.85rem, 1.8vw, 1.45rem); font-weight: 800; line-height: 1.1; }
+.eitr-home-catalog h2 { max-width: 17ch; margin-bottom: 14px; }
+.eitr-home-brief > div { flex: 1; }
+.eitr-home-brief h2 { font-size: clamp(29px, 3vw, 48px); margin-bottom: 12px; }
+.eitr-home-brief p + p { margin-top: 10px; }
+.eitr-home-partners { width: var(--eitr-wrap); margin-inline: auto; padding-block: 18px; border-block: 1px solid var(--eitr-line); }
+.eitr-home-story-photo { flex: 0 0 clamp(88px, 18vw, 220px); margin: 0; }
+.eitr-home-story-photo img { display: block; width: 100%; aspect-ratio: 1.75; object-fit: cover; border-radius: 14px; }
+.eitr-home-story h2 { font-size: clamp(24px, 2.4vw, 36px); margin-bottom: 10px; }
+.eitr-home-contact { background: var(--eitr-soft); }
+.eitr-home-contact-inner { justify-content: space-between; }
+.eitr-home-contact-inner .wp-block-buttons { margin-top: 0; }
+
+@media (max-width: 860px) {
+    .home .eitr-navigation { background: var(--eitr-navy); padding-inline: 8px; }
+    .home .eitr-navigation .sub-menu { color: white; background: transparent; }
+    .home .eitr-navigation .sub-menu a:hover { color: var(--eitr-orange); }
+    .eitr-home-hero-copy { padding-block: 145px 108px; }
+    .eitr-home-three { gap: 10px; }
+}
+@media (max-width: 600px) {
+    .eitr-home-slide > .wp-block-cover__background { background-image: linear-gradient(90deg, #10283ed9, #10283e68), linear-gradient(#10283ead, transparent 45%, #10283e55); }
+    .eitr-home-hero-copy :is(h1, h2) { font-size: clamp(48px, 12vw, 64px); }
+    .eitr-home-controls { bottom: 24px; }
+    .eitr-home-three { grid-template-columns: 1fr; gap: 8px; }
+    .eitr-home-programs .eitr-home-three { padding-block: 15px; }
+    .eitr-home-catalog-inner, .eitr-home-brief, .eitr-home-contact-inner { flex-wrap: wrap; }
+    .eitr-home-brief > div { flex-basis: 100%; }
+    .eitr-home-story-photo img { aspect-ratio: 1; }
+}

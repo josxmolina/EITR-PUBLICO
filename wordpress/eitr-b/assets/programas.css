@@ -1,0 +1,100 @@
+.eitr-program-page h1, .eitr-program-page h2, .eitr-program-page h3, .eitr-program-page h4 {
+    margin: 0 0 14px;
+    font-weight: 800;
+    line-height: 1.12;
+    letter-spacing: -.04em;
+}
+.eitr-program-page h1 { font-size: clamp(44px, 6.5vw, 104px); }
+.eitr-program-page h2 { font-size: clamp(32px, 4vw, 60px); }
+.eitr-program-page h3 { font-size: clamp(23px, 2.2vw, 32px); }
+.eitr-program-page h4 { font-size: clamp(18px, 1.5vw, 23px); margin-block: 20px 10px; }
+.eitr-program-page p { margin: 0 0 14px; }
+.eitr-program-page .eitr-kicker {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    font-weight: 800;
+    font-size: .75rem;
+    letter-spacing: .13em;
+    text-transform: uppercase;
+}
+.eitr-program-intro { color: white; background: var(--eitr-navy); }
+.eitr-program-intro-copy { padding-block: clamp(48px, 7vw, 108px); }
+.eitr-program-intro-copy h1 { max-width: 17ch; }
+.eitr-program-intro-copy h1 em { color: var(--eitr-orange); font-style: normal; }
+.eitr-program-intro-copy > p:not(.eitr-kicker) { max-width: 53ch; font-size: clamp(1.05rem, 1.45vw, 1.25rem); }
+.eitr-program-intro.wp-block-cover { min-height: 360px; padding: 0; }
+.eitr-program-page .wp-block-cover > .has-background-dim.wp-block-cover__background {
+    background-color: transparent;
+    opacity: 1;
+}
+.eitr-program-cover > .wp-block-cover__background { background-image: linear-gradient(90deg, #10283ef2, #10283ebd 44%, #10283e36 95%); }
+.eitr-program-grid { display: grid; gap: clamp(15px, 3vw, 38px); }
+.eitr-program-grid-two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.eitr-program-grid-three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.eitr-program-page .eitr-section + .eitr-section { padding-top: 0; }
+.eitr-program-card { min-height: clamp(245px, 24vw, 380px); align-items: end; padding: 18px; border-radius: 12px; }
+.eitr-program-card > .wp-block-cover__background { background-image: linear-gradient(transparent 12%, #172f48f5 88%); }
+.eitr-program-card h2 { font-size: clamp(27px, 3vw, 45px); margin-bottom: 4px; }
+.eitr-program-card h2 a { color: white; text-decoration: none; }
+.eitr-program-card h2 a:hover { color: var(--eitr-orange); }
+.eitr-program-card h2 a::after { content: ''; position: absolute; inset: 0; }
+.eitr-program-card:focus-within { outline: 3px solid var(--eitr-blue); outline-offset: 3px; }
+.eitr-program-card p { margin-bottom: 0; }
+.eitr-program-step { padding: clamp(15px, 2vw, 29px); border-radius: 12px; background: var(--eitr-soft); }
+.eitr-program-step > p { color: var(--eitr-ink); margin-bottom: 0; }
+.eitr-program-grid + h3, .eitr-program-grid + .eitr-program-photo, .eitr-program-photos { margin-top: 28px; }
+.eitr-program-page .eitr-practice-list p { margin: 0; }
+.eitr-program-page .eitr-practice-list a { overflow-wrap: anywhere; }
+.eitr-program-page .eitr-practice-list a[href*='/colegios-y-academias/']::after, .eitr-program-page .eitr-practice-list a[href*='/estancias-en-malaga/']::after { content: '→' / ''; }
+.eitr-program-photo { margin-inline: 0; }
+.eitr-program-photo img { display: block; width: 100%; aspect-ratio: 1.65; object-fit: cover; border-radius: 12px; }
+.eitr-program-feature { align-items: center; }
+.eitr-program-feature-copy { padding-block: 16px; }
+.eitr-program-tint { background: var(--eitr-soft); }
+.eitr-program-actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 15px; border-top: 1px solid var(--eitr-line); }
+.eitr-program-actions > :is(h2, p) { margin: 0; }
+.eitr-program-actions h2 { font-size: clamp(23px, 2.5vw, 36px); }
+.eitr-program-page .wp-block-details { padding-block: 13px; border-bottom: 1px solid var(--eitr-line); }
+.eitr-program-page .wp-block-details summary { font-weight: 800; cursor: pointer; }
+.eitr-program-page .wp-block-details p { margin-top: 10px; }
+.eitr-destination-card { min-height: clamp(180px, 17vw, 260px); }
+.eitr-team-member .eitr-program-photo img { aspect-ratio: 4 / 5; object-position: center 24%; }
+.eitr-team-member .eitr-team-role { color: var(--eitr-blue); font-weight: 800; }
+.eitr-program-page .wp-block-video { max-width: 760px; margin-inline: 0; }
+.eitr-program-page .wp-block-video video { display: block; width: 100%; }
+.eitr-contact-direct h3 { margin-top: 24px; }
+.eitr-contact-direct .eitr-program-photo img { max-width: 440px; }
+.eitr-contact-form label { display: block; font-weight: 800; }
+.eitr-contact-form :is(input[type=email], textarea) {
+    display: block;
+    width: 100%;
+    margin-top: 5px;
+    padding: 10px 12px;
+    border: 1px solid var(--eitr-blue);
+    border-radius: 6px;
+    background: white;
+    color: var(--eitr-navy);
+    font: inherit;
+    font-weight: 400;
+}
+.eitr-contact-form textarea { min-height: 120px; resize: vertical; }
+.eitr-contact-form input[type=submit] {
+    border: 0;
+    border-radius: 100px;
+    padding: .8rem 1.2rem;
+    background: var(--eitr-orange);
+    color: var(--eitr-navy);
+    font: inherit;
+    font-weight: 800;
+    cursor: pointer;
+}
+.eitr-contact-form :is(input, textarea):focus-visible { outline: 3px solid var(--eitr-blue); outline-offset: 3px; }
+.eitr-contact-form .wpcf7-response-output { margin-inline: 0; }
+
+@media (max-width: 700px) {
+    .eitr-program-grid-two, .eitr-program-grid-three { grid-template-columns: minmax(0, 1fr); }
+    .eitr-program-intro.wp-block-cover { min-height: 315px; }
+    .eitr-program-cover > .wp-block-cover__background { background-image: linear-gradient(90deg, #10283eed, #10283e98); }
+    .eitr-program-card { min-height: 210px; }
+}

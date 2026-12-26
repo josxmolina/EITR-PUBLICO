@@ -1,0 +1,12 @@
+ruta_actual;destino_previsto;accion
+/;/;Conservar
+/contacto;/contacto/;Conservar con barra canónica
+/quienes-somos;/sobre-eitr/;Redirigir tras validar en staging
+/aprende-idiomas-en-el-extranjero/jovenes-idiomas;/jovenes/;Redirigir solo la ruta exacta
+/aprende-idiomas-en-el-extranjero/adultos-idiomas;/adultos/;Redirigir solo la ruta exacta
+/aprende-idiomas-en-el-extranjero/familias-idiomas;/familias/;Redirigir solo la ruta exacta
+/aprende-idiomas-en-el-extranjero/jovenes-idiomas/jovenes-ingles/dublin-verano;/destinos/dublin/verano-en-dublin/;Redirigir tras validar en staging
+/programa-practicas-en-el-extranjero-2;/programa-practicas-en-el-extranjero-2;Conservar ficha externa enlazada y sus subrutas
+/idiomas-on-line;/idiomas-on-line;Conservar ficha externa enlazada
+/cursos-bonificados;/cursos-bonificados;Conservar ficha externa enlazada
+/wp-content/uploads/;/wp-content/uploads/;Conservar archivos exactos en dependencias-web-antigua.csv

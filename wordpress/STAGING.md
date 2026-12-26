@@ -1,0 +1,9 @@
+# EITR · revisión para staging
+
+Este paquete contiene el tema, la protección del formulario, un WXR de las páginas públicas y los medios seleccionados. Se ha preparado a partir de la instalación local. La importación y la configuración del sitio de staging quedan pendientes.
+
+- Copia `wp-content/themes/eitr-b/` y `wp-content/plugins/eitr-contacto/` a sus directorios de WordPress. El plugin proporciona el señuelo del formulario de EITR. Contact Form 7 se instala por separado desde el directorio de WordPress.
+- Importa el WXR con el importador de WordPress y asigna las páginas a una cuenta editorial de staging. Los archivos de `medios/` conservan la estructura relativa de `wp-content/uploads/`. Registra los medios en la biblioteca y remapea sus IDs a partir de `configuracion-editorial.json` antes de validar los bloques, las miniaturas y el archivo de vídeos. Las URLs del origen en los metadatos WXR usan `https://eitr-migracion.example.invalid` como identificador de exportación. Los enlaces guardados en los bloques usan rutas relativas al dominio.
+- Configura Inicio, los tres menús, el archivo audiovisual y el PDF final a partir del manifiesto. Selecciona en **Ajustes → Catálogo EITR** el PDF final importado. El acceso al visor anterior debe seguir abriendo el PDF mientras el HTML no corresponda a esa edición.
+- El formulario de pruebas queda fuera de la exportación. Contacto conserva los canales directos. Configura el formulario y el correo autorizados en staging, con validación en servidor, un campo señuelo `eitr-website` y la opción `eitr_contact_form_id` apuntando al formulario de EITR. Verifica una entrega antes de habilitarlo en la página.
+- Revisa `mapa-urls-publicas.csv` y conserva los destinos exactos de `dependencias-web-antigua.csv`. Valida las redirecciones como rutas exactas. Los hijos de las fichas antiguas y los archivos referenciados necesitan conservarse hasta verificar su sustitución.

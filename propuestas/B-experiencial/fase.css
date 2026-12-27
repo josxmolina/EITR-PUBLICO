@@ -159,7 +159,7 @@
  .fase.vista-familias .insideHero{padding-bottom:55px}
  .fase.vista-familias .insideHero>div{max-width:none}
  .fase.vista-familias .insideHero>img+img{width:47%;right:-5%;bottom:3%;border-width:5px}
- .fase.vista-centros .groupPhoto{gap:8px}
+ .fase.vista-centros .groupPhoto{gap:8px;grid-template-columns:minmax(0, 3fr) minmax(0, 2fr)}
  .fase.vista-centros .groupPhoto img{height:38vw}
  .fase.vista-sobre .insideHero>img{order:initial}
  .fase.vista-contacto .contactPage form{padding:18px}
